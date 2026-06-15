@@ -1,0 +1,33 @@
+# ===== 학생 데이터·성적 산출물 절대 커밋 금지 (개인정보) =====
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.hwp
+*.hwpx
+*.zip
+
+# 제출물·채점 산출물 폴더/파일
+**/submissions/
+**/_codeview/
+**/_att/
+**/_att_crops/
+*_final_grades*
+*_채점결과*
+*_채점결과.md
+출석부*
+채점입력_대시보드*
+정답풀이_모음*
+성적*
+
+# ===== 빌드/캐시 =====
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
